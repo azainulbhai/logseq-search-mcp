@@ -26,7 +26,7 @@ An MCP (Model Context Protocol) server that provides full-text search across a [
 ### Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/logseq-search-mcp.git
+git clone https://github.com/azainulbhai/logseq-search-mcp.git
 cd logseq-search-mcp
 uv sync
 ```
