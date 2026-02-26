@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "logseq-search-mcp"
+version = "0.1.0"
+description = "MCP server for full-text search across a Logseq knowledge graph"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.2.0",
+]
+
+[project.scripts]
+logseq-search-mcp = "logseq_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/logseq_mcp"]
